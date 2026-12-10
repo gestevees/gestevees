@@ -4,11 +4,9 @@
 
 # 👨🏻‍💻 Guilherme Esteves
 
-**`Desenvolvedor Web em Formação`**
+Olá! Meu nome é Guilherme Esteves, tenho 21 anos e sou natural de Ribeirão Preto - São Paulo, Brasil. Sou formado no ensino médio integrado ao curso técnico em Informática pelo Senac Ribeirão Preto e, atualmente, curso Ciência da Computação 8° Semestre no Centro Universitário Barão de Mauá (CBM).
 
-Olá! Meu nome é Guilherme Esteves, tenho 21 anos e sou natural de Ribeirão Preto - São Paulo, Brasil. Sou formado no ensino médio integrado ao curso técnico em Informática pelo Senac Ribeirão Preto e, atualmente, curso Ciência da Computação 7° Semestre no Centro Universitário Barão de Mauá (CBM).
-
-Desde criança, tenho grande interesse e dedicação à tecnologia, buscando me especializar e atuar na área, com foco em desenvolvimento web, criação e implementação de aplicações, versionamento, lógica de programação, modelagem de dados, modelagem de dados e desenvolvimento de sistemas em contexto de estudo e projetosalém de gestão e organização de projetos. Busco constantemente aprimorar minhas habilidades técnicas e contribuir para soluções inovadoras e eficientes.
+Desde criança, tenho grande interesse e dedicação à tecnologia, buscando me especializar e atuar na área, com foco em desenvolvimento web, criação e implementação de aplicações, versionamento, lógica de programação, modelagem de dados e desenvolvimento de sistemas em contexto de estudo e projetos, além de gestão e organização de projetos. Busco constantemente aprimorar minhas habilidades técnicas e contribuir para soluções inovadoras e eficientes.
 
 ✉️  Você pode entrar em contato comigo pelo endereço de e-mail: [estevesg988@gmail.com](mailto:estevesg988@gmail.com)
 
